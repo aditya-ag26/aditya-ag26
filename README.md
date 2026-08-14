@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-agarwal26)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aditya.smcs@gmail.com)
-[![Resume](https://img.shields.io/badge/Résumé-2F2F2F?style=for-the-badge&logo=readdotcv&logoColor=white)](TODO-RESUME-LINK)
+[![Resume](https://img.shields.io/badge/Résumé-2F2F2F?style=for-the-badge&logo=readdotcv&logoColor=white)](https://github.com/aditya-ag26/aditya-ag26/blob/main/aditya%20resume%20august%2026.pdf)
 
 </div>
 
@@ -42,9 +42,12 @@
 | **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) |
 | **Cloud & Ops** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 
-<div align="center">
+## What I care about
 
-<img height="140" src="https://github-readme-stats.vercel.app/api?username=aditya-ag26&show_icons=true&hide_border=true&theme=github_dark&hide=issues" />
-<img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-ag26&layout=compact&hide_border=true&theme=github_dark&langs_count=6" />
+> **Models are only half the job.**
 
-</div>
+| **Build** | **Measure** | **Ship** |
+|:--|:--|:--|
+| RAG pipelines that actually retrieve the right context | Retrieval quality, model accuracy & hallucination | Containerized services with CI/CD |
+| LLM inference & serving | Latency, throughput & cold starts | Cloud deployments that survive real traffic |
+| Graph-based ML systems | Ranking, recall & calibration | Systems that are observable and maintainable |
