@@ -21,10 +21,10 @@
 
 | | Highlight |
 |:--|:--|
-| **[Meridian](TODO-REPO-URL)** — KOL influence platform<br><sub>Resolves researcher identity across 4 scholarly APIs, scores 14 influence indicators. Human-in-the-loop LangGraph runs that pause and resume mid-pipeline.</sub><br><sub>`FastAPI` `LangGraph` `pgvector` `AWS`</sub> | Same-field similarity **0.65**<br>vs cross-field **0.14** |
-| **[AI Consciousness Assistant](TODO-REPO-URL)** — cited RAG over 158 papers<br><sub>A calibrated guardrail (F1 0.939) declines out-of-scope questions before any model call. Two autoscaling Cloud Run services behind CI/CD.</sub><br><sub>`FastAPI` `FAISS` `ONNX` `GCP`</sub> | Cold start **110s → 19s**<br>via PyTorch → ONNX |
-| **[Smart Stock Predictor](TODO-REPO-URL)** — LSTM + Transformer forecasts<br><sub>Deploys gate on tests, Trivy scans, and CodeQL. Squeezed onto a 512 MB tier with an LRU model cache and worker recycling.</sub><br><sub>`Django` `TensorFlow` `React` `Docker`</sub> | **MAPE 3.41%** |
-| **[Weak Signals in CV](TODO-REPO-URL)** — research trend forecasting<br><sub>Temporal keyword pipeline building Emergence and Impact Maps to surface research frontiers.</sub><br><sub>`Python` `Pandas` `NLP`</sub> | 13 years of arXiv data |
+| **[Meridian](https://github.com/aditya-ag26/KOL-influence-scoring-system)** — KOL influence platform<br><sub>Resolves researcher identity across 4 scholarly APIs, scores 14 influence indicators. Human-in-the-loop LangGraph runs that pause and resume mid-pipeline.</sub><br><sub>`FastAPI` `LangGraph` `pgvector` `AWS`</sub> | Same-field similarity **0.65**<br>vs cross-field **0.14** |
+| **[AI Consciousness Assistant](https://github.com/aditya-ag26/ai-consciousness-project)** — cited RAG over 158 papers<br><sub>A calibrated guardrail (F1 0.939) declines out-of-scope questions before any model call. Two autoscaling Cloud Run services behind CI/CD.</sub><br><sub>`FastAPI` `FAISS` `ONNX` `GCP`</sub> | Cold start **110s → 19s**<br>via PyTorch → ONNX |
+| **[Smart Stock Predictor](https://github.com/aditya-ag26/Smart-Stock-Prediction)** — LSTM + Transformer forecasts<br><sub>Deploys gate on tests, Trivy scans, and CodeQL. Squeezed onto a 512 MB tier with an LRU model cache and worker recycling.</sub><br><sub>`Django` `TensorFlow` `React` `Docker`</sub> | **MAPE 3.41%** |
+| **[Weak Signals in CV](https://github.com/sidsharmaa/weak-signals-new)** — research trend forecasting<br><sub>Temporal keyword pipeline building Emergence and Impact Maps to surface research frontiers.</sub><br><sub>`Python` `Pandas` `NLP`</sub> | 13 years of arXiv data |
 
 ## At SBILab
 
